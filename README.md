@@ -31,6 +31,8 @@ pip install torch torchvision --index-url https://download.pytorch.org/whl/cu130
 pip install -r requirements.txt
 ```
 
+> Python 版本：建议使用 3.10–3.13（已在 Python 3.10 / 3.11 / 3.13 上验证整份 `requirements.txt` 可通过 pip 依赖解析，见 issue #2）。
+>
 > 说明：`requirements.txt` 默认**不强制安装** `xformers / flash-attn / bitsandbytes / wandb`（可选项，很多环境尤其 Windows 会安装失败）。
 > 需要时可按需 `pip install xformers`，并在配置里把 `xformers: true` 打开。
 
